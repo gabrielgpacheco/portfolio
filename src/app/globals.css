@@ -4,6 +4,7 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: #00ff41;
+  --animate-fade-in-up: fade-in-up 0.6s ease-out forwards;
   --color-primary-dark: #00cc33;
   --color-card: #1a1a1a;
   --color-card-light: #ffffff;
@@ -73,4 +74,20 @@ body {
 
 .neon-glow {
   animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes grow-width {
+  from { width: 0 }
+  to { width: var(--target) }
 }

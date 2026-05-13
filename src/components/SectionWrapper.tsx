@@ -1,24 +1,49 @@
 "use client"
 
-import { motion } from "framer-motion"
+import { useEffect, useRef, useState } from "react"
+import { cn } from "@/lib/utils"
 
-interface SectionWrapperProps {
+export default function SectionWrapper({
+  id,
+  children,
+  className,
+}: {
   id: string
   children: React.ReactNode
   className?: string
-}
+}) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [inView, setInView] = useState(false)
 
-export default function SectionWrapper({ id, children, className = "" }: SectionWrapperProps) {
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setInView(true)
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.1 }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
   return (
-    <motion.section
-      id={id}
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-100px" }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
-      className={`mx-auto max-w-6xl px-6 py-24 ${className}`}
-    >
-      {children}
-    </motion.section>
+    <section id={id} className={cn("py-20 md:py-28", className)}>
+      <div
+        ref={ref}
+        className={cn(
+          "mx-auto max-w-6xl px-6 transition-all duration-700 ease-out",
+          inView
+            ? "translate-y-0 opacity-100"
+            : "translate-y-8 opacity-0"
+        )}
+      >
+        {children}
+      </div>
+    </section>
   )
 }

@@ -1,0 +1,16 @@
+<IfModule mod_headers.c>
+  # 1 year - assets with content hash (JS, CSS, fonts)
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "max-age=31536000, public, immutable"
+  </FilesMatch>
+
+  # 1 month - images
+  <FilesMatch "\.(webp|png|jpeg|jpg|gif|svg|ico)$">
+    Header set Cache-Control "max-age=2592000, public"
+  </FilesMatch>
+
+  # no cache - HTML pages
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+</IfModule>

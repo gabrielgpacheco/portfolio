@@ -16,8 +16,16 @@ export default function Hero() {
   const [titleIndex, setTitleIndex] = useState(0)
   const [charIndex, setCharIndex] = useState(0)
   const [deleting, setDeleting] = useState(false)
+  const [ready, setReady] = useState(false)
 
   useEffect(() => {
+    const timer = setTimeout(() => setReady(true), 300)
+    return () => clearTimeout(timer)
+  }, [])
+
+  useEffect(() => {
+    if (!ready) return
+
     const current = titles[titleIndex]
     let timeout: ReturnType<typeof setTimeout>
 
@@ -35,7 +43,7 @@ export default function Hero() {
     }
 
     return () => clearTimeout(timeout)
-  }, [charIndex, deleting, titleIndex])
+  }, [charIndex, deleting, titleIndex, ready])
 
   return (
     <section
@@ -52,20 +60,12 @@ export default function Hero() {
         }}
       />
 
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
+      <div
         className="relative z-10 flex flex-col items-center text-center px-6"
       >
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.2 }}
-          className="mb-4 font-mono text-sm text-primary tracking-widest uppercase"
-        >
+        <p className="mb-4 font-mono text-sm text-primary tracking-widest uppercase">
           Gabriel Pacheco
-        </motion.p>
+        </p>
 
         <h1 className="max-w-4xl text-4xl font-bold leading-tight sm:text-6xl md:text-7xl">
           {t("hero.title")}
@@ -73,17 +73,15 @@ export default function Hero() {
 
         <div className="mt-6 h-8">
           <span className="font-mono text-lg text-muted sm:text-xl">
-            {titles[titleIndex].slice(0, charIndex)}
-            <span className="animate-pulse text-primary">|</span>
+            {ready ? (
+              <>{titles[titleIndex].slice(0, charIndex)}<span className="animate-pulse text-primary">|</span></>
+            ) : (
+              <span className="opacity-0">placeholder</span>
+            )}
           </span>
         </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.2 }}
-          className="mt-12 flex gap-4"
-        >
+        <div className="mt-12 flex gap-4">
           <a
             href="#projects"
             className="rounded-full bg-primary px-8 py-3 font-medium text-black transition-all hover:bg-primary/90 hover:shadow-[0_0_30px_rgba(0,255,65,0.3)]"
@@ -96,18 +94,15 @@ export default function Hero() {
           >
             {t("hero.cta_contact")}
           </a>
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
 
-      <motion.a
+      <a
         href="#about"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2 }}
         className="absolute bottom-8 animate-bounce text-muted"
       >
         <ChevronDown size={28} />
-      </motion.a>
+      </a>
     </section>
   )
 }

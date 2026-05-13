@@ -1,7 +1,6 @@
 "use client"
 
 import { useState } from "react"
-import { motion } from "framer-motion"
 import SectionWrapper from "./SectionWrapper"
 import { skills } from "@/data/skills"
 import { cn } from "@/lib/utils"
@@ -28,23 +27,12 @@ export default function Skills() {
   return (
     <SectionWrapper id="skills">
       <div className="mb-12 text-center">
-        <motion.p
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mb-2 font-mono text-sm text-primary"
-        >
+        <p className="mb-2 font-mono text-sm text-primary">
           {t("skills.subtitle")}
-          </motion.p>
-          <motion.h2
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
-            className="text-3xl font-bold sm:text-4xl"
-          >
-            {t("skills.heading")}
-          </motion.h2>
+        </p>
+        <h2 className="text-3xl font-bold sm:text-4xl">
+          {t("skills.heading")}
+        </h2>
       </div>
 
       <div className="mb-10 flex flex-wrap justify-center gap-3">
@@ -66,27 +54,26 @@ export default function Skills() {
 
       <div className="mx-auto max-w-2xl space-y-6">
         {filtered.map((skill, index) => (
-          <motion.div
+          <div
             key={skill.name}
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: index * 0.05 }}
+            className="animate-fade-in-up"
+            style={{ animationDelay: `${index * 50}ms` }}
           >
             <div className="mb-2 flex items-center justify-between">
               <span className="text-sm font-medium">{skill.name}</span>
               <span className="font-mono text-xs text-muted">{skill.level}%</span>
             </div>
             <div className="h-2 overflow-hidden rounded-full bg-surface">
-              <motion.div
-                initial={{ width: 0 }}
-                whileInView={{ width: `${skill.level}%` }}
-                viewport={{ once: true }}
-                transition={{ duration: 1, ease: "easeOut", delay: index * 0.05 }}
+              <div
                 className="h-full rounded-full bg-primary shadow-[0_0_8px_rgba(0,255,65,0.4)]"
+                style={{
+                  width: `${skill.level}%`,
+                  transition: "width 1s ease-out",
+                  transitionDelay: `${index * 50}ms`,
+                }}
               />
             </div>
-          </motion.div>
+          </div>
         ))}
       </div>
     </SectionWrapper>
