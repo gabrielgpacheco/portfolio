@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Sobre",
+    "skills": "Skills",
+    "projects": "Projetos",
+    "testimonials": "Depoimentos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "title": "Criando experiências digitais que transformam negócios",
+    "cta_projects": "Ver Projetos",
+    "cta_contact": "Contato"
+  },
+  "about": {
+    "subtitle": "./sobre-mim",
+    "heading": "Transformando ideias em código",
+    "p1": "Sou um desenvolvedor fullstack sênior com mais de 13 anos de experiência criando soluções web completas. Especialista em WordPress, PHP e Javascript, combino performance, design e usabilidade para entregar projetos que realmente fazem a diferença.",
+    "p2": "Já trabalhei com startups, agências digitais e empresas de grande porte, sempre focado em entregar código limpo, performático e de fácil manutenção. Acredito que tecnologia de qualidade é a base para o sucesso de qualquer negócio digital.",
+    "highlights": {
+      "experience": "Anos de Experiência",
+      "projects": "Projetos Entregues",
+      "sites": "Sites WordPress",
+      "satisfaction": "Satisfação"
+    }
+  },
+  "skills": {
+    "subtitle": "./skills",
+    "heading": "Minhas Habilidades",
+    "filter_all": "Todas",
+    "filter_frontend": "Frontend",
+    "filter_backend": "Backend",
+    "filter_wordpress": "WordPress",
+    "filter_design": "Design"
+  },
+  "projects": {
+    "subtitle": "./projetos",
+    "heading": "Projetos em Destaque",
+    "filter_all": "Todos",
+    "filter_wordpress": "WordPress",
+    "filter_javascript": "Javascript",
+    "filter_fullstack": "Fullstack",
+    "view_project": "Ver Projeto",
+    "close": "Fechar",
+    "items": {
+      "origo": { "description": "Site institucional Origo Energia com tema WordPress personalizado." },
+      "gi": { "description": "Site institucional GI Group Holding com tema WordPress e conexão api para sistema de leads." },
+      "ultragaz": { "description": "Site institucional Ultragaz com tema WordPress personalizado, conexão com sistema de leads via api." },
+      "shake": { "description": "E-commerce de suplementos nutricionais com tema WordPress personalizado e sistema de leads via cadastramento." },
+      "c3w": { "description": "Site corporativo com tema customizado com Elementor." },
+      "cmm": { "description": "Portal de notícias com gerenciamento de conteúdo via painel wordpress, React no front-end em conteúdos customizados." },
+      "hubway": { "description": "Hubway agência de publicidade." },
+      "kaptiva": { "description": "Landing page e blog corporativo Kaptiva com Elementor e SEO otimizado." },
+      "ultra-sales": { "description": "Plataforma de leads construída com integração nativa Marketing Cloud da Salesforce para campanhas de marketing digital da Ultragaz." }
+    }
+  },
+  "testimonials": {
+    "subtitle": "./depoimentos",
+    "heading": "O que dizem sobre mim",
+    "prev": "Depoimento anterior",
+    "next": "Próximo depoimento",
+    "label": "Depoimento",
+    "items": {
+      "1": {
+        "text": "Tive o prazer de trabalhar com o Gabriel e posso dizer que ele é um profissional excelente, com uma ampla bagagem de conhecimentos para lidar com diferentes situações. Durante seu tempo na Math, conseguiu dar manutenção a soluções em WordPress feitas por mim e criar novas do zero, demonstrando sua expertise com o CMS e com diferentes linguagens de programação.",
+        "role": "Desenvolvedor WordPress",
+        "company": "MATH Group"
+      },
+      "2": {
+        "text": "Tive o prazer de acompanhar de perto o trabalho do Gabriel na MATH Group. Ele é um desenvolvedor Full Stack extremamente competente, com uma habilidade ímpar em WordPress. O que mais me impressionou foi sua capacidade de gerenciar e entregar projetos complexos para diversos clientes simultaneamente, sempre mantendo o alto padrão de qualidade. É um profissional dedicado, técnico e que realmente entrega valor para o time.",
+        "role": "Squad Leader | Experiência em portais | Tecnologias Web",
+        "company": "MATH Group"
+      },
+      "3": {
+        "text": "Um dos melhores devs que já tive o prazer de trabalhar junto, extremamente competente e seguro. Sem dizer que aprendi demais trabalhando ao seu lado. Um profissional e ser humano incrivel.",
+        "role": "Salesforce Marketing Cloud Architect",
+        "company": "Ultragaz"
+      },
+      "4": {
+        "text": "Gabriel é um full stack developer super dedicado e atencioso no qual eu tive um grande prazer de trabalhar, atuou de forma impecável como desenvolvedor em projetos pequenos, grandes e complexos. Possui excelente conhecimento em WordPress, Front-end, Back-end e forte habilidade com desenvolvimento PHP. Gabriel apresenta com frequência resoluções técnicas e criativas para solução de problemas além de possuir também um excelente perfil de liderança e gestão como Tech lead.",
+        "role": "Senior Project Manager",
+        "company": "Ultragaz"
+      },
+      "5": {
+        "text": "Gabriel é o desenvolvedor responsável pela programação, hospedagem e suporte do meu website. Profissional dedicado e talentoso, Gabriel tem alto nível de atendimento e profundo domínio das linguagens que aplica em seus projetos web. Disposto e solícito, age prontamente sempre que há necessidade de algum tipo de inclusão, exclusão ou alteração de dados na página. Sou imensamente satisfeito com o resultado alcançado e recomendo os serviços do Gabriel a quem busca um profissional hábil, ágil e com ótimo atendimento.",
+        "role": "Broadcast Technician | Filmmaker",
+        "company": "Freelancer"
+      },
+      "6": {
+        "text": "Gabriel é criativo, esperto, fã de inovações e não tem medo de errar. Estamos trabalhando juntos no ''CM+'' desde 2011 e já superamos muitas dificuldades, graças ao perfil empreendedor dele, sempre querendo melhorar o site e dando dicas. Ele também cuida da parte burocrática da empresa e é um fantástico administrador. Gabriel sempre tem uma opinião sincera para dar, incentiva a equipe, lidera com facilidade e é muito bom trabalhar com ele.",
+        "role": "Senior Recruiter @ Mars Brasil",
+        "company": "Cinema em Muito Mais"
+      }
+    }
+  },
+  "contact": {
+    "subtitle": "./contato",
+    "heading": "Vamos trabalhar juntos",
+    "description": "Estou disponível para projetos freelancer, contratação CLT ou PJ.",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "location": "Localização",
+    "location_value": "Brasil — Remoto"
+  },
+  "footer": {
+    "copyright": "© {year} Gabriel Pacheco. Todos os direitos reservados.",
+    "built_with": "Construído com",
+    "and": "e"
+  }
+}
